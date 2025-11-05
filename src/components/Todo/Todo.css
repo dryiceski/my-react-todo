@@ -1,0 +1,29 @@
+.delete-button {
+    cursor: pointer;
+    margin-left: 15px;
+}
+.task-done-button {
+    cursor: pointer;
+}
+
+
+.task{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    min-width: 300px;
+    border-radius: 6px;
+    margin-top: 6px;
+}
+.task:hover{
+    background-color: rgb(55, 53, 53);
+}
+
+.task-not-done{
+    cursor: pointer;
+}
+.task-done{
+    text-decoration: line-through;
+    color: #5c676e;
+    cursor: pointer;
+}
